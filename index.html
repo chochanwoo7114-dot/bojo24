@@ -493,7 +493,7 @@ $('run').onclick=function(){
  var sit=[];if(ck('c_baby'))sit.push('출산(입양)');if(ck('c_kid0')||ck('c_kid9'))sit.push('어린 자녀 양육');if(ck('c_old'))sit.push('65세 이상 가족 부양');if(ck('c_dis'))sit.push('장애인 가족 돌봄');if(ck('c_rent'))sit.push('월세 부담');if(ck('c_med'))sit.push('큰 의료비 지출');if(ck('c_crisis'))sit.push('갑작스러운 실직·질병 등 위기');
  if(sit.length)txt+='현재 '+sit.join(', ')+'으로 생활비 부담이 큰 상황입니다.\n';
  txt+='아래 제도의 자격 확인과 신청을 요청드립니다: '+out.map(function(o){return o.t}).join(', ')+'.\n소득·재산 조사와 금융정보 제공에 동의합니다.\n(보조24 진단 결과를 참고해 작성한 초안이며, 실제 선정은 소관 기관이 결정합니다.)';
- h+='<div class="res"><h4>신청서 초안 (고쳐 쓰셔도 됩니다)</h4><textarea id="draft"></textarea></div>';
+ h+='<div class="res"><h4>신청서 초안 (고쳐 쓰셔도 됩니다)</h4><textarea id="draft" aria-label="입력"></textarea></div>';
  h+='<p class="warn">이 결과는 소득만으로 본 예상입니다. 실제로는 재산을 소득으로 환산한 소득인정액과 가구 특성으로 판단합니다.</p>';
  $('result').innerHTML=h;$('draft').value=txt;
  [].forEach.call(document.querySelectorAll('[data-d]'),function(b){b.onclick=function(){ics(b.getAttribute('data-t'),b.getAttribute('data-d'))}});
