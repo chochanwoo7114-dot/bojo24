@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://bojo24.co.kr/sitemap.xml
+
+#DaumWebMasterTool:c7fe242e53ec2bde7f09d563d1e4d80a0b77d83af6f71df38e219a302879c398:uEwY9d4V/BGPkzpGIDivrQ==
