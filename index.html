@@ -425,7 +425,8 @@ document.addEventListener('keydown',function(e){if(M.hidden)return;if(e.key==='E
 <label><input type="checkbox" id="c_med"> 올해 큰 의료비 지출</label>
 <label><input type="checkbox" id="c_crisis"> 갑작스러운 실직·질병 등 위기</label>
 </div>
-<button class="btn" id="run" type="button">내 혜택 찾기</button>
+<p class="sub" style="margin:8px 0">가구원 수와 월 소득만 넣어도 결과가 나옵니다. 나이·사는 곳·상황 체크는 더 정확히 보고 싶을 때만 고르세요.</p>
+<button class="btn" id="run" type="button">내 혜택 찾기</button> <button class="btn ghost" id="demoRun" type="button">예시 가구로 먼저 보기</button>
 <div id="result" aria-live="polite"></div>
 </section>
 
@@ -746,6 +747,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <dl class="upg-dict"><dt>기준 중위소득</dt><dd>우리나라 모든 가구를 소득 순서로 줄 세웠을 때 가운데 가구의 소득입니다. 복지 제도는 '중위소득의 몇 %'로 대상을 정합니다.</dd><dt>소득인정액</dt><dd>실제 소득에 재산을 소득으로 바꾼 금액을 더한 값입니다. 기초생활보장 등에서 대상 여부를 가를 때 씁니다.</dd><dt>차상위계층</dt><dd>기초생활수급자는 아니지만 소득인정액이 기준 중위소득 50% 이하인 가구를 말합니다.</dd><dt>바우처</dt><dd>정해진 곳에 쓸 수 있도록 금액을 충전해 주는 이용권입니다. 에너지바우처, 문화누리카드 등이 있습니다.</dd><dt>신청주의</dt><dd>대상이어도 직접 신청해야 받을 수 있는 원칙입니다. 그래서 '몰라서 못 받는' 혜택이 생깁니다.</dd><dt>소급 지급</dt><dd>신청이 늦었을 때 이전 기간 몫을 거슬러 올라가 지급하는 것입니다. 제도마다 인정 여부가 다르니 확인이 필요합니다.</dd><dt>주민센터 신청형</dt><dd>온라인보다 주민센터(행정복지센터) 방문 신청이 기본인 지원입니다. 신분증과 서류를 챙겨 가야 합니다.</dd><dt>국민비서</dt><dd>정부가 문자·앱으로 생활 정보와 신청 안내를 보내 주는 알림 서비스입니다.</dd></dl>
 </div></section>
 
+<section class="upg-sec" id="first-review" aria-labelledby="first-review-h"><div class="wrap"><h2 id="first-review-h">첫 후기 주인공을 찾습니다</h2><p class="upg-lead">보조24에는 아직 공개된 이용 후기가 없습니다. 지어낸 후기 대신, 써 보신 분의 솔직한 이야기를 기다립니다. 좋았던 점도 불편했던 점도 괜찮습니다. 보내 주신 글은 게시에 동의하신 경우에만 이름을 가려 올립니다.</p><p><a class="btn" href="mailto:news@dailypress.co.kr?subject=%5B%EB%B3%B4%EC%A1%B024%5D%20%EC%B2%AB%20%ED%9B%84%EA%B8%B0&amp;body=%EC%93%B4%20%EA%B8%B0%EB%8A%A5%3A%0A%EC%A2%8B%EC%95%98%EB%8D%98%20%EC%A0%90%C2%B7%EB%B6%88%ED%8E%B8%ED%96%88%EB%8D%98%20%EC%A0%90%3A%0A%EA%B2%8C%EC%8B%9C%20%EB%8F%99%EC%9D%98(%EC%98%88%2F%EC%95%84%EB%8B%88%EC%98%A4)%3A">메일로 첫 후기 보내기</a></p></div></section>
 <section class="upg-sec upg-faq" id="upg-faq" aria-labelledby="upg-faq-h"><div class="wrap">
 <h2 id="upg-faq-h">자주 묻는 질문</h2>
 <details><summary>보조24는 정부 기관인가요?</summary><p>아닙니다. 보조24는 지팍스(GIPAX)가 운영하는 민간 안내 서비스이며, 행정안전부의 「보조금24」·「정부24」와 관계가 없습니다. 실제 신청과 지급은 소관 기관에서 이뤄집니다.</p></details><details><summary>이용료가 있나요?</summary><p>진단·검색·체크리스트·마감 알림 등 이 페이지의 기능은 모두 무료입니다.</p></details><details><summary>개인정보를 입력해야 하나요?</summary><p>아닙니다. 진단에 쓰는 가구원 수·소득 같은 값은 이용자 기기 안에서만 계산되며, 주민등록번호·인증서·비밀번호는 받지 않습니다.</p></details><details><summary>진단 결과대로 꼭 받을 수 있나요?</summary><p>아닙니다. 결과는 공고 기준에 맞춘 안내용 추정입니다. 소득·재산 조사 결과에 따라 달라질 수 있으니 신청 전에 소관 기관(보건복지상담센터 129, 정부민원안내 110)에서 확인하세요.</p></details><details><summary>부모님 혜택을 자녀가 대신 확인할 수 있나요?</summary><p>정부 「보조금24」는 가족이 주민센터에서 정보제공에 동의하면 다른 지역에 사는 가족이 혜택을 확인할 수 있도록 하고 있습니다. 아래 '부모님 혜택, 자녀가 대신 확인' 안내를 참고하세요.</p></details><details><summary>신청 마감을 놓치지 않으려면?</summary><p>진단 결과의 '달력에 마감 알림 저장'으로 휴대전화 달력에 마감 7일 전 알림을 넣을 수 있습니다.</p></details>
@@ -959,11 +961,17 @@ $('run').onclick=function(){
  if(sit.length)txt+='현재 '+sit.join(', ')+'으로 생활비 부담이 큰 상황입니다.\n';
  txt+='아래 제도의 자격 확인과 신청을 요청드립니다: '+out.map(function(o){return o.t}).join(', ')+'.\n소득·재산 조사와 금융정보 제공에 동의합니다.\n(보조24 진단 결과를 참고해 작성한 초안이며, 실제 선정은 소관 기관이 결정합니다.)';
  h+='<div class="res"><h4>신청서 초안 (고쳐 쓰셔도 됩니다)</h4><textarea id="draft" aria-label="입력"></textarea></div>';
+ h+='<div class="res" id="keepBox"><h4>결과 남기기</h4><div class="meta">결과는 이 화면에서만 만들어지고 어디에도 보내지 않습니다. 필요하면 직접 복사·공유·인쇄해 두세요.</div><div class="acts"><button class="btn ghost" type="button" id="copyRes">결과 복사</button><button class="btn ghost" type="button" id="shareRes">가족에게 공유</button><button class="btn ghost" type="button" id="printRes">결과 인쇄·PDF 저장</button></div><p class="meta" style="margin-top:10px"><b>다음 단계</b> · 받은 지원금과 세금 정리는 <a href="https://www.gipax.kr/tax/">세무도움</a>, 아이 용돈·경제 교육은 <a href="https://kidsmoneyai.com/" target="_blank" rel="noopener">용돈학교</a>에서 이어 보세요. (GIP 패밀리 자사 안내)</p></div>';
  h+='<p class="warn">이 결과는 소득만으로 본 예상입니다. 실제로는 재산을 소득으로 환산한 소득인정액과 가구 특성으로 판단합니다.</p>';
  $('result').innerHTML=h;$('draft').value=txt;
  [].forEach.call(document.querySelectorAll('[data-d]'),function(b){b.onclick=function(){ics(b.getAttribute('data-t'),b.getAttribute('data-d'))}});
  $('printBtn').onclick=function(){window.print()};
+ var sum='[보조24 진단 결과]\n'+hh+'인 가구 · '+sel.options[sel.selectedIndex].text+'\n'+out.map(function(o){return '- '+o.t+': '+o.amt}).join('\n')+'\n※ 소득만으로 본 예상이며 실제 선정은 소관 기관이 결정합니다.\nhttps://bojo24.co.kr/';
+ $('copyRes').onclick=function(){if(window.upgCopy)upgCopy(sum,'결과를 복사했습니다');};
+ $('shareRes').onclick=function(){if(navigator.share){navigator.share({title:'보조24 진단 결과',text:sum}).catch(function(){})}else if(window.upgCopy)upgCopy(sum,'공유 문구를 복사했습니다. 대화방에 붙여 넣으세요');};
+ $('printRes').onclick=function(){window.print()};
 };
+$('demoRun').onclick=function(){$('hh').value='3';$('inc').value='2400000';$('age').value='36';$('c_kid9').checked=true;$('run').click();};
 
 var LIFE=[["청년(19~34세)",[["청년월세 지원","무주택 청년 월 최대 20만 원, 최대 2년","bokjiro"],["청년미래적금","2026년 신설, 정부 기여금 매칭","gov24"],["국민내일배움카드","직업훈련비","gov24"],["군복무 크레딧","2026년 이후 전역 최대 12개월","nps"]]],
 ["신혼·출산",[["첫만남이용권","첫째 200만·둘째 이상 300만 원","gov24"],["부모급여","0세 월 100만 원","bokjiro"],["출산 크레딧","2026년 이후 출산 첫째부터","nps"],["혜택알리미 자동 신청","임신·출산·육아 지역 혜택","gov24"]]],
